@@ -37,7 +37,11 @@ print(sum(marks.values()))
 # Errors
 # print(student["phone"])  # key isn't there
 
-values = {"a": 1, "a": 2}
-print(values)
+# values = {"a": 1, "a": 2} # gives only the second value
+# print(values)  
+
+# print(student["phone"])        # crashes with KeyError, because "phone" isn't in the dictionary
+print(student.get("phone"))      # prints None, no crash
+# [] crashes on a missing key (KeyError), but .get() returns None, so it's the safe way to look something up
 
 
