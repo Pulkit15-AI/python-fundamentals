@@ -16,3 +16,9 @@
 - Confused me: why add(3, 4) gave None when i used print instead of return
 - First thing tomorrow: lists and tuples
 - Watched: 3Blue1Brown ep 1. a neuron is individual processing unit and a layer is group of neurons
+
+## Day 4
+- Learned: lists and tuples, how to add, remove, sort, and reverse items, and how to write list functions like average, largest, and count_even
+- Confused me: print(names.reverse()) printed None, because reverse() changes the list in place and returns nothing. also sorted(names) doesn't change the original list, so reversing the original gave the wrong order
+- First thing tomorrow: dictionaries
+- Watched:3Blue1Brown ep 2. cost = average error over all training data. learning = finding weights that minimize the cost. the gradient shows the steepest uphill direction, so the network steps the opposite way, repeatedly (gradient descent).
