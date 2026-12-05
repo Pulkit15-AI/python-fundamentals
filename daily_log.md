@@ -28,3 +28,9 @@
 - Confused me: count_items. i tried to use one counter variable, but a dictionary has to hold a separate count for each item. also an else attached to a for loop doesn't run per item
 - First thing tomorrow: strings
 - Watched: 3Blue1Brown ep 3. backpropagation computes the gradient of the cost. each weight and bias is nudged in proportion to its effect, and mini-batches approximate the gradient to train faster.
+
+## Day 6
+- Learned: string methods (slicing, upper/lower, strip, split, isdigit, isupper, isalnum), looping through a string, and built a password strength checker as a function
+- Confused me: i put the length check inside the character loop, so an empty password crashed with a KeyError. checks that don't depend on each character belong outside the loop
+- First thing tomorrow: rest day, then files in week 2
+- Posted: first weekly LinkedIn post about what i built this week
