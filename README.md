@@ -5,3 +5,4 @@ My Python learning journey as a second-year AI/ML student at IIT Guwahati.
 - Day 2: if/elif/else, loops, number guessing game.
 - Day 3: functions, return values, guessing game with functions.
 - Day 4: lists, tuples, names list program, list challenges.
+- Day 5: dictionaries, student marks tracker, dictionary challenges.

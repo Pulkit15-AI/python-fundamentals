@@ -22,3 +22,9 @@
 - Confused me: print(names.reverse()) printed None, because reverse() changes the list in place and returns nothing. also sorted(names) doesn't change the original list, so reversing the original gave the wrong order
 - First thing tomorrow: dictionaries
 - Watched:3Blue1Brown ep 2. cost = average error over all training data. learning = finding weights that minimize the cost. the gradient shows the steepest uphill direction, so the network steps the opposite way, repeatedly (gradient descent).
+
+## Day 5
+- Learned: dictionaries (key/value pairs, .items(), .values(), .get()), built a student marks tracker and wrote functions that return dictionaries
+- Confused me: count_items. i tried to use one counter variable, but a dictionary has to hold a separate count for each item. also an else attached to a for loop doesn't run per item
+- First thing tomorrow: strings
+- Watched: 3Blue1Brown ep 3. backpropagation computes the gradient of the cost. each weight and bias is nudged in proportion to its effect, and mini-batches approximate the gradient to train faster.
