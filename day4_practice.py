@@ -47,7 +47,7 @@
 # x , y = point  # unpacking
 # print(x, y)
 
-#-Error 1:
+#-Errors 
 # print(names[10])  # list index put of range
 # print(names.remove("Tom"))   # not in the list
 # point[0] = 10

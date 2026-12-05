@@ -67,7 +67,7 @@
 # hello() # name hello is not defined
 
 #--Error:3---
-def greet(name)
-    print(f"Hello {name}")
+# def greet(name) # error ":" is missing
+#     print(f"Hello {name}")
 
-greet("Pulkit")
+# greet("Pulkit")

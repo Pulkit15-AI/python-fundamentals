@@ -8,9 +8,9 @@
 #----challenge 2:is_even----
 # def is_even(a):
 #     if a % 2 == 0:
-#         return "True"
+#         return True
 #     else:
-#         return "False"
+#         return False
 
 # test = is_even(10)
 # print(test)
@@ -34,9 +34,9 @@
 # def grade(marks):
 #     if marks >= 90:
 #         return "A"
-#     elif 89 >= marks >= 75:
+#     elif marks >= 75:
 #         return "B"
-#     elif 74>= marks >= 50:
+#     elif marks >= 50:
 #         return "C"
 #     else:
 #         return "fail"
@@ -52,10 +52,10 @@
 
 #----challenge 5:total----
 # def total(n):
-#     sum = 0
+#     result = 0
 #     for i in range(1,n + 1):
-#         sum = sum + i
-#     return sum 
+#         result = result + i
+#     return result 
 
 # answer = total(5)
 # print(answer)
@@ -66,7 +66,7 @@
 #----challenge 6: table----
 def table(n):
     for i in range(1,11):
-        print(f"{n} X {i} = {n * i}")
+        print(f"{n} x {i} = {n * i}")
 
 table(7)
 
