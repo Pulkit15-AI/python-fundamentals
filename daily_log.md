@@ -34,3 +34,9 @@
 - Confused me: i put the length check inside the character loop, so an empty password crashed with a KeyError. checks that don't depend on each character belong outside the loop
 - First thing tomorrow: rest day, then files in week 2
 - Posted: first weekly LinkedIn post about what i built this week
+
+## Day 8
+- Learned: reading and writing text files (r, w, a, with open), a word frequency counter, a contact book with functions and a menu loop, and linear algebra chapter 1 (vectors)
+- Confused me: where to start building the contact book. building one function at a time and testing each before moving on helped. also my filename check only accepted "sample.txt", and punctuation stayed attached to words in the word counter
+- First thing tomorrow: CSV files
+- Watched: 3Blue1Brown linear algebra ch 1. in physics a vector is an arrow, in CS an ordered list of numbers, in maths anything you can add and scale. vectors are added tip to tail, and scaling stretches, squishes, or reverses them.
