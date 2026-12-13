@@ -1,10 +1,46 @@
-# python-fundamentals
-My Python learning journey as a second-year AI/ML student at IIT Guwahati.
+\# python-fundamentals
 
-- Day 1: setup, variables, input/print, first program.
-- Day 2: if/elif/else, loops, number guessing game.
-- Day 3: functions, return values, guessing game with functions.
-- Day 4: lists, tuples, names list program, list challenges.
-- Day 5: dictionaries, student marks tracker, dictionary challenges.
-- Day 6: strings, password strength checker.
-- Day 8: text files, word frequency counter, contact book.
+
+
+Python and AI/ML learning log. Second-year, online degree, IIT Guwahati.
+
+Goal: ML engineer, paid internship in 6–8 months.
+
+
+
+\## Structure
+
+\- `practice/` — daily exercises, kept as evidence of the work
+
+\- `projects/` — programs with a purpose
+
+\- `roadmap.md` — the 24-week plan
+
+\- `day-by-day.md` — day 9 to 168, one line each
+
+\- `progress.md` — where I am right now
+
+\- `daily\_log.md` — what I learned and what broke, every day
+
+
+
+\## Projects
+
+
+
+| File | What it does |
+
+|---|---|
+
+| `projects/guessing\_game.py` | number guessing game with an attempt limit |
+
+| `projects/guessing\_game\_functions.py` | the same game, refactored into functions |
+
+| `projects/password\_checker.py` | password strength rules |
+
+| `projects/student\_tracker.py` | marks tracker using dictionaries |
+
+| `projects/word\_counter.py` | word frequency counter for a text file |
+
+| `projects/contact\_book.py` | menu-driven contact book with search and delete |
+
