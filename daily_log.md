@@ -40,3 +40,8 @@
 - Confused me: where to start building the contact book. building one function at a time and testing each before moving on helped. also my filename check only accepted "sample.txt", and punctuation stayed attached to words in the word counter
 - First thing tomorrow: CSV files
 - Watched: 3Blue1Brown linear algebra ch 1. in physics a vector is an arrow, in CS an ordered list of numbers, in maths anything you can add and scale. vectors are added tip to tail, and scaling stretches, squishes, or reverses them.
+
+## Day 9
+- Learned: CSV files with csv.reader, DictReader and DictWriter. csv.reader returns each row as a list of strings, DictReader uses the header as dictionary keys, and int(row["score"]) is needed before doing maths. Built csv_stats.py to write summary.csv with each subject's average, minimum and maximum, plus a toppers.csv exercise that keeps tied top scorers.
+- Confused me: remembering that every field read from CSV is text until converted, and handling the Physics tie instead of keeping only the first topper.
+- First thing tomorrow: try / except / else / finally, raising my own errors, and hardening csv_stats.py against missing files and bad rows
