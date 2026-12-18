@@ -164,24 +164,28 @@ So: two 60-minute sessions in weeks 7–8, embedded in Pandas work. Never study 
 - **The only metric that matters:** conversations that turn into a call. Two a month from month 3.
 - **Profile:** headline says what you build, not what you are learning; pin your two best repositories; put the live URL in Featured.
 
-## 7c. DSA in Python
+## 7c. DSA in C++
 
-You do not need C or Java. Python is accepted for ML and data interviews at almost every Indian company. A handful of SDE-only teams prefer C++ or Java, and those are not your target. Learning C in order to study algorithms means learning pointers and memory management, which is not the skill being tested.
+C++ is the language for DSA here. It is accepted in every interview round, and it is the standard for competitive programming and most DSA resources. Python stays the language for everything else: ML, projects, and the daily build. Keep the two separate.
 
-And you have already done DSA without noticing it. `word_counter.py` is a frequency-count problem — the canonical hashmap exercise. `contact_book.py` is a hashmap with O(1) lookup. `sorted(counts.items(), key=lambda x: x[1])` is an O(n log n) sort. Nothing new is needed; the missing piece is naming what you did.
+And you have already done DSA without noticing it. `word_counter.py` is a frequency-count problem, the canonical hashmap exercise. `contact_book.py` is a hashmap with O(1) lookup. `sorted(counts.items(), key=lambda x: x[1])` is an O(n log n) sort. The concepts are done. The new work is writing them in C++ syntax.
 
-**The Python toolkit.** Know these instead of writing them from scratch:
+**The C++ toolkit.** Learn these before writing your own versions:
 
 | Need | Use | Cost |
 |---|---|---|
-| lookup by key | `dict` | O(1) average |
-| membership test | `set` | O(1) average |
-| add/remove at both ends | `collections.deque` | O(1) |
-| counting | `collections.Counter` | O(n) |
-| smallest or largest k | `heapq` | O(n log k) |
-| sorting | `sorted(key=...)` | O(n log n) |
-| index and value together | `enumerate` | O(n) |
-| pairs | `zip` | O(n) |
+| dynamic array | `vector` | O(1) amortised push_back |
+| lookup by key | `unordered_map` | O(1) average |
+| membership test | `unordered_set` | O(1) average |
+| ordered keys | `map` / `set` | O(log n) |
+| add/remove at both ends | `deque` | O(1) |
+| stack / queue | `stack`, `queue` | O(1) |
+| smallest or largest k | `priority_queue` | O(n log k) |
+| sorting | `sort(v.begin(), v.end(), cmp)` | O(n log n) |
+| counting | `unordered_map<int,int>` | O(n) |
+| pairs | `pair`, structured bindings | O(1) |
+
+**Language basics to learn inside the DSA block (not a separate course):** `#include <bits/stdc++.h>`, `vector`, references (`&`), `auto`, range-based `for`, `string`, lambdas for `sort`, and fast I/O (`ios::sync_with_stdio(false)`). Expect about the first week to be slower than Python. That is normal.
 
 **Schedule: 16 weeks, one problem a day, 25 minutes.**
 
@@ -195,9 +199,9 @@ And you have already done DSA without noticing it. `word_counter.py` is a freque
 | 11–12 | graph BFS/DFS | 10 |
 | 13–16 | dynamic programming basics | 15 |
 
-**Rules:** 20 minutes attempting, 10 minutes reading the optimal solution, then re-solve it from memory the next day. Never more than 45 minutes in a day. Skip hards. Do not buy a course. Work through NeetCode 150 in order — it is free, curated, and has Python solutions.
+**Rules:** 20 minutes attempting, 10 minutes reading the optimal solution, then re-solve it from memory the next day. Never more than 45 minutes in a day. Skip hards. Do not buy a course. Work through NeetCode 150 in order: it is free, curated, and has C++ solutions. Compile locally with `g++ -std=c++17 -O2` and keep one `.cpp` file per problem in a `dsa/` folder, committed daily.
 
-**Where it actually appears in ML work:** deduplicating rows (set vs list), joining features (dict), group-by aggregation (dict of lists), percentile and AUC computation (sorting), sampling without repeats (set), dependency ordering and graph traversal (BFS/DFS), and knowing why an O(n²) loop over a million rows will not finish.
+**Where it actually appears in ML work:** deduplicating rows (set vs list), joining features (map), group-by aggregation (map of vectors), percentile and AUC computation (sorting), sampling without repeats (set), dependency ordering and graph traversal (BFS/DFS), and knowing why an O(n²) loop over a million rows will not finish. You will meet these ideas in Python at work, but the thinking is identical.
 
 ## 8. Weekly scorecard
 
