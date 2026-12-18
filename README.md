@@ -21,15 +21,4 @@ Goal: ML engineer, paid internship in 6–8 months.
 | `Projects/student_tracker.py` | marks tracker using dictionaries |
 | `Projects/word_counter.py` | word frequency counter for a text file |
 | `Projects/contact_book.py` | menu-driven contact book with search and delete |
-| `Projects/csv_stats.py` | reads `scores.csv` and writes per-subject average/min/max to `summary.csv` |
 
-## Running anything
-
-Run these from the repo root. No dependencies yet — everything is standard library.
-
-```bash
-python Projects/word_counter.py
-python Practice/day9_practice.py
-python Projects/csv_stats.py
-python Practice/day9_toppers.py
-```
